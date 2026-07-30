@@ -37,7 +37,7 @@ export const services: Service[] = [
     tagline:
       "A site that books the job instead of just describing your business.",
     whoFor:
-      "Owners whose current site is a digital business card — nice to look at, doesn't ring the phone.",
+      "Owners whose current site is a digital business card. Nice to look at, doesn't ring the phone.",
     whatsIncluded: [
       "Pages built around the services you actually sell",
       "Fast load times on a phone with one bar of signal",

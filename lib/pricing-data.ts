@@ -61,5 +61,5 @@ export const pricingNotes = {
   contract: "No long-term contract. Cancel any time from the dashboard.",
   setupFee: "No setup fee. Most accounts are live within one afternoon.",
   notIncluded:
-    "Not included in any plan: paid ad spend, review removal or filtering of any kind (we don't offer that, and neither should anyone), and custom website builds — those are priced separately under Websites.",
+    "Not included in any plan: paid ad spend, review removal or filtering of any kind (we don't offer that, and neither should anyone), and custom website builds. Those are priced separately under Websites.",
 };

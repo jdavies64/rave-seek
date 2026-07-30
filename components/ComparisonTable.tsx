@@ -6,7 +6,7 @@ const rows = [
   },
   {
     label: "Contract length",
-    raveseek: "None — cancel any time",
+    raveseek: "None, cancel any time",
     platform: "Often a 12-month agreement",
   },
   {
@@ -21,7 +21,7 @@ const rows = [
   },
   {
     label: "Ever run a service business?",
-    raveseek: "Yes — still running one today",
+    raveseek: "Yes, still running one today",
     platform: "Rarely",
   },
 ];

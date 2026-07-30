@@ -32,14 +32,14 @@ export const articles: Article[] = [
         heading: "Why asking feels awkward in the first place",
         paragraphs: [
           "You just did good work. The last thing you want is to undercut it by sounding like you're begging for a favor. That's usually why owners either skip the ask entirely or bolt it onto the invoice as an afterthought nobody reads.",
-          "The fix isn't a better script. It's better timing. A request that shows up at the right moment doesn't need to be clever — it just needs to show up.",
+          "The fix isn't a better script. It's better timing. A request that shows up at the right moment doesn't need to be clever. It just needs to show up.",
         ],
       },
       {
         id: "the-right-moment",
         heading: "The right moment is right after relief, not right after payment",
         paragraphs: [
-          "Payment and satisfaction aren't the same moment. Someone can pay you and still be mid-hassle — waiting on a part, double-checking the work, dealing with a mess in the driveway. The review request should go out once the job is actually, fully done, from the customer's point of view, not just closed out in your books.",
+          "Payment and satisfaction aren't the same moment. Someone can pay you and still be mid-hassle: waiting on a part, double-checking the work, dealing with a mess in the driveway. The review request should go out once the job is actually, fully done, from the customer's point of view, not just closed out in your books.",
           "For a fast job like a repair or a haul-away, that's often the same day. For a multi-week job like a re-roof or an install, it's after the final walk-through, not after the deposit.",
         ],
       },
@@ -47,15 +47,15 @@ export const articles: Article[] = [
         id: "what-to-say",
         heading: "What to actually say",
         paragraphs: [
-          "Keep it short and specific to the job you just did. \"Thanks for letting us take care of your AC today — if you've got 30 seconds, a review helps other folks in the area find someone they can trust\" beats a generic \"please review us\" every time, because it names the actual work.",
-          "Don't ask twice in the same message. One clear ask, one link, one tap. If they don't respond, a single follow-up a few days later is fine — a barrage isn't.",
+          "Keep it short and specific to the job you just did. \"Thanks for letting us take care of your AC today, and if you've got 30 seconds, a review helps other folks in the area find someone they can trust\" beats a generic \"please review us\" every time, because it names the actual work.",
+          "Don't ask twice in the same message. One clear ask, one link, one tap. If they don't respond, a single follow-up a few days later is fine. A barrage isn't.",
         ],
       },
       {
         id: "ask-everyone",
         heading: "Ask everyone, not just the customers you're sure about",
         paragraphs: [
-          "It's tempting to only ask the customers you're confident were thrilled. That's called review gating, and it's against Google's policies and the FTC's rule on consumer reviews — not just a bad look, an actual violation.",
+          "It's tempting to only ask the customers you're confident were thrilled. That's called review gating, and it's against Google's policies and the FTC's rule on consumer reviews. Not just a bad look, an actual violation.",
           "It's also bad math. If you only ask your best jobs, you're working harder for fewer total reviews. Ask everyone, and the honest average almost always looks better than the handful you'd have cherry-picked yourself.",
         ],
       },
@@ -82,9 +82,9 @@ export const articles: Article[] = [
       },
       {
         id: "volume-vs-quality",
-        heading: "Volume isn't the enemy of quality — it's usually downstream of it",
+        heading: "Volume isn't the enemy of quality, it's usually downstream of it",
         paragraphs: [
-          "This isn't an argument for chasing five-star reviews at the expense of honesty. It's the opposite. The businesses with the most reviews usually aren't the ones with the best marketing — they're the ones who ask every single customer, every single time, instead of relying on the rare customer who leaves one unprompted.",
+          "This isn't an argument for chasing five-star reviews at the expense of honesty. It's the opposite. The businesses with the most reviews usually aren't the ones with the best marketing. They're the ones who ask every single customer, every single time, instead of relying on the rare customer who leaves one unprompted.",
           "Unprompted reviews are a trickle. A handful of people out of every hundred jobs will think to leave one on their own. Everyone else needs to be asked, and most of them will, if the ask is easy.",
         ],
       },
@@ -108,7 +108,7 @@ export const articles: Article[] = [
     excerpt:
       "Most contractor websites are a digital business card. Here's what a site should be doing instead: booking the job.",
     metaDescription:
-      "What a home service business website should actually accomplish beyond looking nice — booking the job, not just describing the business.",
+      "What a home service business website should actually accomplish beyond looking nice: booking the job, not just describing the business.",
     sections: [
       {
         id: "the-business-card-problem",
@@ -122,7 +122,7 @@ export const articles: Article[] = [
         id: "what-actually-books-jobs",
         heading: "What actually books the job",
         paragraphs: [
-          "Click-to-call on every page, not just the contact page. A short form — name, phone, what's going on — instead of a long intake form nobody finishes on their phone.",
+          "Click-to-call on every page, not just the contact page. A short form (name, phone, what's going on) instead of a long intake form nobody finishes on their phone.",
           "Fast load time. A beautiful site that takes eight seconds to load on a job-site phone connection loses the customer before they see it.",
           "Clear service pages that match what people actually search for, instead of one vague \"services\" page trying to cover everything at once.",
         ],
@@ -131,7 +131,7 @@ export const articles: Article[] = [
         id: "pairing-with-reviews",
         heading: "Why this pairs with review automation",
         paragraphs: [
-          "A great website with no reviews still asks a stranger to take a leap of faith. A site that shows real, recent reviews — pulled straight from your Google Business Profile — answers the trust question before it's even asked.",
+          "A great website with no reviews still asks a stranger to take a leap of faith. A site that shows real, recent reviews, pulled straight from your Google Business Profile, answers the trust question before it's even asked.",
           "That's the whole idea behind pairing a website with review automation: the site earns the click, and a steady stream of honest reviews earns the trust that turns the click into a booked job.",
         ],
       },

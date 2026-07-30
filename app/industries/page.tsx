@@ -8,7 +8,7 @@ import ConversionLadder from "@/components/ConversionLadder";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Industries We Serve — Review Automation by Trade",
+  title: "Industries We Serve: Review Automation by Trade",
   description:
     "Review automation built per trade: HVAC, lawn care, roofing, home repairs, and junk removal. The request timing changes because the job flow changes.",
   alternates: { canonical: `${siteConfig.url}/industries` },
@@ -35,7 +35,7 @@ export default function IndustriesPage() {
           </h2>
           <p className="mt-4 text-body-text">
             These are the trades we have the most real reps in, so they&apos;re the ones we&apos;ve
-            written pages for. We work with home service businesses outside this list too — we
+            written pages for. We work with home service businesses outside this list too. We
             just don&apos;t publish a page pretending to know your job flow before we&apos;ve run
             it. Call{" "}
             <a href={siteConfig.phoneHref} className="font-semibold text-primary underline">

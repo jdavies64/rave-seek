@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Button from "@/components/Button";
 import HowItWorks from "@/components/HowItWorks";
@@ -11,12 +12,23 @@ import { siteConfig } from "@/lib/site-config";
 import { pricingTiers } from "@/lib/pricing-data";
 import { homeFeaturedFaqs } from "@/lib/faq-data";
 import { industries } from "@/lib/industries-data";
+import { faqPageSchema } from "@/lib/schema";
+import JsonLd from "@/components/JsonLd";
+
+export const metadata: Metadata = {
+  title: `${siteConfig.name}: Never Miss Another Review`,
+  description:
+    "Review automation for home service businesses. Every completed job gets asked, automatically. Free 2-week trial, live in one afternoon, no long-term contract.",
+  alternates: { canonical: siteConfig.url },
+};
 
 export default function Home() {
   const faqs = homeFeaturedFaqs();
 
   return (
     <>
+      <JsonLd data={faqPageSchema(faqs.map((f) => ({ q: f.q, a: f.a })))} />
+
       {/* 1. Hero */}
       <section className="mx-auto max-w-7xl px-4 pt-12 pb-16 md:px-8 md:pt-20">
         <div className="grid items-center gap-10 lg:grid-cols-2">
@@ -50,7 +62,7 @@ export default function Home() {
               <span className="h-3 w-3 rounded-full bg-accent" />
               <span className="h-3 w-3 rounded-full bg-ink/20" />
               <span className="ml-2 text-xs font-semibold text-muted">
-                RaveSeek — Request Queue
+                RaveSeek Request Queue
               </span>
             </div>
             <div className="mt-4 space-y-3">
@@ -112,7 +124,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 md:grid-cols-2 md:px-8">
           <div className="rounded-2xl border-2 border-ink bg-white p-8 hard-shadow aspect-video flex items-center justify-center text-center">
             <p className="text-sm text-muted px-6">
-              [Photo of real work — pressure washing job in progress]
+              [Photo of real work: pressure washing job in progress]
             </p>
           </div>
           <div>
@@ -122,7 +134,7 @@ export default function Home() {
             <p className="mt-4 text-body-text">
               RaveSeek started because its founder ran a pressure washing company and watched
               good jobs pile up with nothing to show for them on Google. Every part of this
-              system was built to fix that problem first — and it&apos;s still running that same
+              system was built to fix that problem first, and it&apos;s still running that same
               business today.
             </p>
             <Button href="/about" variant="outline" className="mt-6">
@@ -141,7 +153,7 @@ export default function Home() {
         <div className="mt-8 rounded-2xl border-2 border-dashed border-ink/40 bg-white/60 p-10">
           <p className="font-heading font-bold text-ink">[NEEDS REAL DATA]</p>
           <p className="mt-2 text-sm text-body-text">
-            A real client spotlight — one business, one number, one quote — goes here once we
+            A real client spotlight (one business, one number, one quote) goes here once we
             have a permissioned case study to publish.
           </p>
           <Link href="/case-studies" className="mt-4 inline-block text-sm font-semibold text-primary hover:underline">

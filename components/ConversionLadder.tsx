@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/site-config";
 /**
  * The three-rung conversion ladder every page offers, in order:
  *  1. Book a demo (primary)
- *  2. Start now / self-serve — no self-serve flow exists yet, so this rung
+ *  2. Start now / self-serve. No self-serve flow exists yet, so this rung
  *     points at the demo link rather than a fake onboarding page.
  *     See SETUP_TODO.md.
  *  3. Low-commitment short form

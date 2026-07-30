@@ -2,12 +2,12 @@ const steps = [
   {
     number: "01",
     title: "Connect your Google Business Profile",
-    body: "Takes a few minutes. You keep full ownership — we just get permission to send requests and draft replies.",
+    body: "Takes a few minutes. You keep full ownership. We just get permission to send requests and draft replies.",
   },
   {
     number: "02",
     title: "A job gets marked complete",
-    body: "Through your CRM, Zapier, or a simple text — however you already track finished jobs.",
+    body: "Through your CRM, Zapier, or a simple text, however you already track finished jobs.",
   },
   {
     number: "03",

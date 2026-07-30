@@ -14,7 +14,7 @@ export default function LeadForm({
       <h3 className="font-heading text-xl font-bold md:text-2xl">{heading}</h3>
       <p className="mt-1 text-sm text-body-text">{subheading}</p>
 
-      {/* Swap action to the real GHL webhook when it exists — see SETUP_TODO.md */}
+      {/* Swap action to the real GHL webhook when it exists. See SETUP_TODO.md */}
       <form
         action={siteConfig.leadFormEndpoint}
         method="post"

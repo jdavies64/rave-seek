@@ -230,7 +230,7 @@ export default function ReviewAutomationPage() {
             Here&apos;s the part nobody selling gating wants to say out loud: asking everyone is
             also just better math. Most owners only get around to asking the customers they&apos;re
             already sure about, which is a handful a month. Ask every completed job and you get a
-            far bigger, honest sample — and an honest sample of good work reads better than a
+            far bigger, honest sample, and an honest sample of good work reads better than a
             curated one, because it looks like what it is.
           </p>
         </div>

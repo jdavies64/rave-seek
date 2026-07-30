@@ -13,7 +13,7 @@ import { faqPageSchema } from "@/lib/schema";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Services — Review Automation & Websites for Home Service Businesses",
+  title: "Services: Review Automation & Websites for Home Service Businesses",
   description:
     "Two services for home service businesses: automated review collection that asks every completed customer, and websites built to book jobs. See what each includes.",
   alternates: { canonical: `${siteConfig.url}/services` },

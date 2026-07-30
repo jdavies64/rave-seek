@@ -30,7 +30,7 @@ export const faqs: FAQItem[] = [
     id: "getting-started-3",
     category: "Getting Started",
     q: "What do you need from me to get started?",
-    a: "Access to your Google Business Profile and a way to tell us when a job is complete — that can be as simple as a text, or a connection to the CRM you already use.",
+    a: "Access to your Google Business Profile and a way to tell us when a job is complete. That can be as simple as a text, or a connection to the CRM you already use.",
   },
   {
     id: "review-automation-1",
@@ -55,7 +55,7 @@ export const faqs: FAQItem[] = [
     id: "websites-1",
     category: "Websites",
     q: "Do I have to switch domains?",
-    a: "No. We can build on your existing domain or set up a new one — either way, we handle the DNS work.",
+    a: "No. We can build on your existing domain or set up a new one. Either way, we handle the DNS work.",
   },
   {
     id: "websites-2",
@@ -81,7 +81,7 @@ export const faqs: FAQItem[] = [
     id: "pricing-3",
     category: "Pricing & Billing",
     q: "What happens to my data if I cancel?",
-    a: "You keep your Google Business Profile, your reviews, and your customer list — that's yours. We delete your data from our systems on request. See our Privacy Policy for the full process.",
+    a: "You keep your Google Business Profile, your reviews, and your customer list. That's yours. We delete your data from our systems on request. See our Privacy Policy for the full process.",
   },
   {
     id: "pricing-4",
@@ -94,7 +94,7 @@ export const faqs: FAQItem[] = [
     id: "compliance-1",
     category: "Compliance & Google's Rules",
     q: "Will this get me more 5-star reviews?",
-    a: "We don't promise that, and you should be skeptical of anyone who does. What we do is make sure every completed job gets asked, honestly, on a schedule. When every customer is asked instead of just the happy ones you remember to text, the average tends to go up on its own — but that's a byproduct of asking everyone, not a guarantee we're selling.",
+    a: "We don't promise that, and you should be skeptical of anyone who does. What we do is make sure every completed job gets asked, honestly, on a schedule. When every customer is asked instead of just the happy ones you remember to text, the average tends to go up on its own, but that's a byproduct of asking everyone, not a guarantee we're selling.",
     homeFeatured: true,
   },
   {
@@ -108,7 +108,7 @@ export const faqs: FAQItem[] = [
     id: "compliance-3",
     category: "Compliance & Google's Rules",
     q: "Can you get rid of a bad review?",
-    a: "No, and we wouldn't build that even if we could. If a review violates Google's own content policies, you can flag it directly with Google — that's the only legitimate path, and it's yours to take, not ours.",
+    a: "No, and we wouldn't build that even if we could. If a review violates Google's own content policies, you can flag it directly with Google. That's the only legitimate path, and it's yours to take, not ours.",
   },
   {
     id: "compliance-4",
@@ -126,7 +126,7 @@ export const faqs: FAQItem[] = [
     id: "integrations-2",
     category: "Integrations",
     q: "I don't use a CRM. Can this still work?",
-    a: "Yes. A lot of our customers mark a job complete with a text or a simple form — you don't need existing software to get started.",
+    a: "Yes. A lot of our customers mark a job complete with a text or a simple form. You don't need existing software to get started.",
   },
 ];
 

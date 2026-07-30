@@ -19,7 +19,8 @@ real thing. Check this file before every launch review.
 | Placeholder | Current value | Trigger condition | Where it lives |
 |---|---|---|---|
 | Industries served | HVAC, Lawn Care, Roofing, Repairs, Junk Removal (5 pages) | Add a new industry page only when a real case study or client exists in that trade — do not pre-build speculative industry pages | `app/industries/*` — one folder per industry, cross-linked to 2 siblings each |
-| Pricing | Review Automation: Starter $99 / Growth $179 / Pro $279 per mo (or $84 / $150 / $233 per mo billed annually), all with a 2-week free trial. Websites: quote-based, no fixed number invented. | Revisit and "unlock" a firmer number once real Brightwork data justifies it — this is a provisional price, not a tested one | `app/pricing/page.tsx`, `lib/pricing-data.ts` |
+| Pricing | Review Automation: Starter $99 / Growth $179 / Pro $279 per mo (or $84 / $150 / $233 per mo billed annually), all with a 2-week free trial. Websites: quote-based, no fixed number invented. | Revisit and "unlock" a firmer number once real Brightwork data justifies it. This is a provisional price, not a tested one | `lib/pricing-data.ts` (single source of truth — the pricing page, home preview, service pages, and pricing schema all read from it) |
+| Competitor price ranges | Category ranges cited on `/pricing` ("$300–$600+/mo", "$1,000+/mo retainers") with a disclaimer that they are publicly advertised ranges | Re-verify against current published vendor pricing before launch, and re-check periodically — stale competitor claims are a substantiation risk | `app/pricing/page.tsx` → `alternatives`, `components/ComparisonTable.tsx` → `rows` |
 
 ## Genuinely blank — nothing to swap yet, by design
 
@@ -57,7 +58,21 @@ emitting `Review`/`AggregateRating` schema once an array is non-empty.
   so the About page tells the founder story with no origin-city anchor.
 - **Website service pricing:** No number was supplied, so the Websites
   service page routes to "Book a demo" for a quote instead of a made-up
-  price — flag if you'd rather have a real starting price published.
+  price. Flag if you'd rather have a real starting price published.
+- **Founder name in bylines:** Blog articles and the About page are written
+  in first person as "Jackson Davies" (`siteConfig.founderName`). Change
+  there if you want a different byline.
+- **Social links:** `facebook.com/raveseek` and `instagram.com/raveseek` are
+  assumed handles in `lib/site-config.ts` and are also emitted in the
+  Organization schema `sameAs`. Verify or remove before launch — a `sameAs`
+  pointing at a profile you don't own is worse than omitting it.
+- **Origin story photos:** Home and About render bracketed
+  `[Photo of real work: ...]` placeholders where real job photos belong. The
+  brief calls for real work photos, not stock, so these are intentionally
+  left as visible gaps rather than filled with stock imagery.
+- **The 2-minute walkthrough** CTA (in the hero and final CTA bands) currently
+  points at `/resources`, where a `[NEEDS REAL DATA]` note explains the video
+  isn't recorded yet. Point it at the real video once it exists.
 
 ## Every [BRACKET] from the original prompt — final disposition
 

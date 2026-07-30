@@ -52,7 +52,7 @@ const timeline = [
 
 const whatWeNeed = [
   "The list of services you actually want to book more of",
-  "Photos of your own work — real jobs beat stock every time",
+  "Photos of your own work. Real jobs beat stock every time",
   "How you want to handle pricing on the site (ranges, from-pricing, or quote-only)",
   "Access to your domain, or we'll help you get it",
   "Your Google Business Profile, so the site and the profile line up",
@@ -239,7 +239,7 @@ export default function WebsitesPage() {
             it.
           </p>
           <p className="mt-3 text-sm text-muted">
-            Review automation pricing is public and starts at $99/mo — see the{" "}
+            Review automation pricing is public and starts at $99/mo. See the{" "}
             <a href="/pricing" className="font-semibold text-primary underline">
               pricing page
             </a>
