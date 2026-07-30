@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f2542d;
+  --color-primary-hover: #d8431e;
+  --color-primary-tint: #fde7de;
+  --color-accent: #1b3b5f;
+  --color-accent-hover: #142c47;
+  --color-accent-tint: #e4ebf2;
+
+  --color-ink: #19140f;
+  --color-body-text: #4a423b;
+  --color-muted: #8a7f74;
+  --color-bg: #fff8f2;
+  --color-surface: #ffffff;
+
+  --font-heading: var(--font-space-grotesk);
+  --font-body: var(--font-inter);
+}
+
+:root {
+  --shadow-hard: 6px 6px 0px 0px var(--color-ink);
+  --shadow-hard-sm: 4px 4px 0px 0px var(--color-ink);
+  --shadow-hard-primary: 6px 6px 0px 0px var(--color-primary);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-body-text);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
+  color: var(--color-ink);
+}
+
+.hard-shadow {
+  box-shadow: var(--shadow-hard);
+  border: 2px solid var(--color-ink);
+}
+
+.hard-shadow-sm {
+  box-shadow: var(--shadow-hard-sm);
+  border: 2px solid var(--color-ink);
+}
+
+.hard-shadow-primary {
+  box-shadow: var(--shadow-hard-primary);
+  border: 2px solid var(--color-ink);
+}
+
+.tap-target {
+  min-height: 44px;
+}
